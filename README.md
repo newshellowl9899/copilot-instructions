@@ -62,3 +62,4 @@ Write your own instruction file before you copy a community template. Start with
 Copilot Instructions is a community repository and is not affiliated with or endorsed by GitHub, Microsoft, or Visual Studio. Copilot, GitHub, and Visual Studio are trademarks of their respective owners. Template contents reflect contributor practice only.
 
 <!-- m:3ffc4ce66c -->
+
